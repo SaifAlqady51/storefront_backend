@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "npx tsc",
-    "start": "nodemon src/server.ts",
+    "build": "node init && npx tsc",
+    "start": "node init && nodemon src/server.ts",
     "test": "export ENV=test && tsc && db-migrate up --env test && tsc && jasmine &&  db-migrate reset --env test",
     "prettier": "prettier --config .prettierrc 'src/**/*.ts' --write",
     "lint": "eslint 'src/**/*.ts'"
